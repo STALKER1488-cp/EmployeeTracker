@@ -1,5 +1,6 @@
 ﻿@page
 @model IndexModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @{
     ViewData["Title"] = "Учет сотрудников";
 }
@@ -118,6 +119,12 @@
     </style>
 </head>
 <body>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <span>Вы вошли как: <strong>@User.Identity?.Name</strong></span>
+        <form method="post" asp-page-handler="Logout">
+            <button type="submit" class="btn btn-danger">Выйти</button>
+        </form>
+    </div>
     <div class="container">
         <h2>Учет сотрудников</h2>
 

@@ -1,10 +1,13 @@
 using EmployeeTracker.Models;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 
 namespace EmployeeTracker.Pages;
-
+[Authorize]
 public class IndexModel : PageModel
 {
     private readonly AppDbContext _context;
@@ -41,14 +44,9 @@ public class IndexModel : PageModel
         return RedirectToPage();
     }
 
-    public async Task<IActionResult> OnPostDeleteAsync(int id)
+    public async Task<IActionResult> OnPostLogoutAsync(int id)
     {
-        var emp = await _context.Employees.FindAsync(id);
-        if (emp != null)
-        {
-            _context.Employees.Remove(emp);
-            await _context.SaveChangesAsync();
-        }
+        await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
         return RedirectToPage();
     }
 }

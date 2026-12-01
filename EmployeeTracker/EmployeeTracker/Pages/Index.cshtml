@@ -122,6 +122,10 @@
         <h2>Учет сотрудников</h2>
 
         <!-- Форма добавления -->
+        <!-- Вывод ошибок валидации, если они возникнут -->
+        <div asp-validation-summary="All" style="color: #dc2626; margin-bottom: 10px; font-size: 14px;"></div>
+
+        <!-- Форма добавления -->
         <form method="post" asp-page-handler="Add" class="add-form">
             <input asp-for="NewEmployee.FullName" placeholder="ФИО" required />
             <input asp-for="NewEmployee.Position" placeholder="Должность" required />
@@ -152,7 +156,9 @@
                         <td>@emp.Department</td>
                         <td>@emp.HireDate.ToShortDateString()</td>
                         <td>
-                            <form method="post" asp-page-handler="Delete" asp-route-id="@emp.Id" style="display:inline;">
+                            <form method="post" asp-page-handler="Delete" asp-route-id="@emp.Id"
+                                  style="display:inline;"
+                                  onsubmit="return confirm('Удалить сотрудника @emp.FullName?');">
                                 <button type="submit" class="btn btn-danger">Удалить</button>
                             </form>
                         </td>

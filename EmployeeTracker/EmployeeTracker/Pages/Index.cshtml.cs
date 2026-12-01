@@ -31,6 +31,10 @@ public class IndexModel : PageModel
             Employees = await _context.Employees.ToListAsync();
             return Page();
         }
+        if (string.IsNullOrWhiteSpace(NewEmployee.Department))
+        {
+            NewEmployee.Department = "Общий";
+        }
 
         _context.Employees.Add(NewEmployee);
         await _context.SaveChangesAsync();

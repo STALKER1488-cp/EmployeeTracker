@@ -12,7 +12,7 @@ public class Employee
     [Required(ErrorMessage = "Укажите должность")]
     public string Position { get; set; } = string.Empty;
 
-    public string Department { get; set; } = "Общий";
+    public string? Department { get; set; } = "Общий";
 
     public DateTime HireDate { get; set; } = DateTime.Today;
 }

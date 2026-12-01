@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmployeeTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+374727d966af1a4628ce6c282d26a63bd7bea641")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmployeeTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmployeeTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

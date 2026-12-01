@@ -434,3 +434,4 @@ F:\EmployeeTracker\EmployeeTracker\EmployeeTracker\obj\Release\net8.0\win-x86\re
 F:\EmployeeTracker\EmployeeTracker\EmployeeTracker\obj\Release\net8.0\win-x86\EmployeeTracker.pdb
 F:\EmployeeTracker\EmployeeTracker\EmployeeTracker\obj\Release\net8.0\win-x86\EmployeeTracker.genruntimeconfig.cache
 F:\EmployeeTracker\EmployeeTracker\EmployeeTracker\obj\Release\net8.0\win-x86\ref\EmployeeTracker.dll
+F:\EmployeeTracker\EmployeeTracker\EmployeeTracker\obj\Release\net8.0\win-x86\EmployeeTracker.sourcelink.json

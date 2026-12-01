@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "F:\\EmployeeTracker\\EmployeeTracker\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\employeetracker.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\employeetracker.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|solutionrelative:employeetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{035C6644-9FEF-484F-A3D9-AD8244008DC3}|EmployeeTracker\\EmployeeTracker.csproj|f:\\employeetracker\\employeetracker\\employeetracker\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,56 +38,94 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeTracker\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeTracker\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T12:35:42.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "EmployeeTracker",
+              "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker.csproj",
+              "RelativeDocumentMoniker": "EmployeeTracker\\EmployeeTracker.csproj",
+              "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker.csproj",
+              "RelativeToolTip": "EmployeeTracker\\EmployeeTracker.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T12:35:39.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "EmployeeTracker\\Pages\\Index.cshtml.cs",
+              "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "EmployeeTracker\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:31:07.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Program.cs",
               "RelativeDocumentMoniker": "EmployeeTracker\\Program.cs",
               "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Program.cs",
               "RelativeToolTip": "EmployeeTracker\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T10:53:17.411Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "EmployeeTracker\\Pages\\Index.cshtml",
               "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Pages\\Index.cshtml",
               "RelativeToolTip": "EmployeeTracker\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAJsAAAAAAAAAAAAuwKUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAKUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-26T10:53:15.306Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Employee.cs",
               "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "EmployeeTracker\\Models\\Employee.cs",
               "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Models\\Employee.cs",
               "RelativeToolTip": "EmployeeTracker\\Models\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T10:53:14.027Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Models\\AppDbContext.cs",
               "RelativeDocumentMoniker": "EmployeeTracker\\Models\\AppDbContext.cs",
               "ToolTip": "F:\\EmployeeTracker\\EmployeeTracker\\EmployeeTracker\\Models\\AppDbContext.cs",
               "RelativeToolTip": "EmployeeTracker\\Models\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T10:53:13.508Z",
               "EditorCaption": ""
